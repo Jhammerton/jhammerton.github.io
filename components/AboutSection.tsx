@@ -8,14 +8,14 @@ export default function AboutSection() {
           <p className="text-gray-300 text-lg leading-relaxed">
             I&apos;m a Business Analytics student at Bradley University, graduating in May 2027,
             with minors in Decision Analysis and Marketing. My goal is to become a data scientist,
-            and I&apos;m building toward that through coursework, internships, and hands-on projects
+            and I&apos;m building toward that through coursework, internships, MOOCs, and hands-on projects
             in analytics and machine learning.
           </p>
           <p className="text-gray-300 text-lg leading-relaxed">
-            At Pointcore, I built and evaluated machine learning prototypes for ServiceNow ticket
-            triage and workload forecasting, analyzed team capacity, and explored reporting automation.
-            My work in supply chain operations and team leadership has also
-            given me experience with the day-to-day problems that data can help solve.
+            At Pointcore, I work on healthcare reporting with SQL and Power BI. I helped the
+            Pastoral Care team track time spent on activities they record outside Epic.
+            Together, we designed a form to capture that work and built a report that brings
+            it all together in one scorecard.
           </p>
           <p className="text-gray-300 text-lg leading-relaxed">
             I built AgeVision to practice taking a machine learning project from data preparation

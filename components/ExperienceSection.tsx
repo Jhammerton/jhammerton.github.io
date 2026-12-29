@@ -5,11 +5,11 @@ const experiences = [
     location: "Peoria, IL",
     dates: "April 2026 – Present",
     bullets: [
-      "Built and evaluated AI/ML prototypes for reporting workflows, including ServiceNow ticket triage and workload forecasting use cases",
-      "Analyzed team capacity, support, and project workload data to support more equitable assignment and projected start-date planning",
-      "Presented practical AI and Copilot use cases to reporting leadership and developed automation concepts using Power Automate and Copilot Studio",
+      "Write SQL queries and build Power BI reports to help leadership make client management decisions",
+      "Worked with Pastoral Care staff to design a custom form and build a report that brings time spent on activities outside Epic into one scorecard",
+      "Completed five Epic certification exams in healthcare business intelligence and reporting",
     ],
-    tags: ["AI/ML", "ServiceNow", "Workload Forecasting", "Power Automate", "Copilot Studio"],
+    tags: ["SQL", "Power BI", "Epic", "Healthcare Analytics"],
   },
   {
     title: "Supply Chain Associate Intern",
