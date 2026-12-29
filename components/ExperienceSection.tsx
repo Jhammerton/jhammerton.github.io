@@ -23,17 +23,6 @@ const experiences = [
     tags: ["Inventory Analysis", "Process Improvement", "Order Fulfillment", "Supply Chain"],
   },
   {
-    title: "Software Developer Intern",
-    company: "Interim HealthCare",
-    location: "Peoria, IL",
-    dates: "October 2025 – January 2026",
-    bullets: [
-      "Helped rebuild website backend components to improve organization and access to company data",
-      "Assisted in building a forecasting model to estimate monthly revenue and completed custom development tasks to improve website efficiency",
-    ],
-    tags: ["Backend Development", "Revenue Forecasting", "Data Organization"],
-  },
-  {
     title: "Team Lead",
     company: "Club Car Wash",
     location: "Peoria, IL",

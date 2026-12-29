@@ -14,8 +14,7 @@ export default function AboutSection() {
           <p className="text-gray-300 text-lg leading-relaxed">
             At Pointcore, I built and evaluated machine learning prototypes for ServiceNow ticket
             triage and workload forecasting, analyzed team capacity, and explored reporting automation.
-            At Interim HealthCare, I helped improve website backend components and develop a monthly
-            revenue forecasting model. My work in supply chain operations and team leadership has also
+            My work in supply chain operations and team leadership has also
             given me experience with the day-to-day problems that data can help solve.
           </p>
           <p className="text-gray-300 text-lg leading-relaxed">
